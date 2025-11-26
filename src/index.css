@@ -1,0 +1,22 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #003366;
+  --accent: #00A3D2;
+  --success: #28A745;
+  --bg: #F5F7FA;
+  --dark: #1A1A1A;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background-color: var(--bg);
+  color: var(--dark);
+}
+
+/* small helpers */
+.container {
+  @apply max-w-6xl mx-auto px-6;
+}
